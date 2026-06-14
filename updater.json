@@ -1,0 +1,23 @@
+{
+  "version": "0.1.1",
+  "notes": "Cập nhật ứng dụng tự động",
+  "pub_date": "2026-06-14T09:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "MÃ_CỦA_WINDOWS_SẼ_CẬP_NHẬT_SAU",
+      "url": "LINK_TẢI_WINDOWS_SẼ_CẬP_NHẬT_SAU"
+    },
+    "darwin-aarch64": {
+      "signature": "MÃ_CỦA_MAC_M1_M2_SẼ_CẬP_NHẬT_SAU",
+      "url": "LINK_TẢI_MAC_M1_SẼ_CẬP_NHẬT_SAU"
+    },
+    "darwin-x86_64": {
+      "signature": "MÃ_CỦA_MAC_INTEL_SẼ_CẬP_NHẬT_SAU",
+      "url": "LINK_TẢI_MAC_INTEL_SẼ_CẬP_NHẬT_SAU"
+    },
+    "linux-x86_64": {
+      "signature": "MÃ_CỦA_LINUX_SẼ_CẬP_NHẬT_SAU",
+      "url": "LINK_TẢI_LINUX_SẼ_CẬP_NHẬT_SAU"
+    }
+  }
+}
