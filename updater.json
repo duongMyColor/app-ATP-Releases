@@ -4,20 +4,20 @@
   "pub_date": "2026-06-14T09:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "MÃ_CỦA_WINDOWS_SẼ_CẬP_NHẬT_SAU",
-      "url": "LINK_TẢI_WINDOWS_SẼ_CẬP_NHẬT_SAU"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS09ZTnlrNXdhb2NFVGhDTjhQT0M1RlFOWkRSQjdhaEQ5eXdSQm9DQUFxZXJoUzNIVzFwS3RueVFHRVIvSTdkR3JYTmdWV0xEZkV0ZGdzUkNlUzU5azNuSTZFbmpsTVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxNDM5MTc3CWZpbGU6QXB0aXMgRW5nbGlzaCBMZWFybmluZ18wLjEuMF94NjQtc2V0dXAuZXhlCmtBUW1nRnpyd3l6dDR4ZUJuZ3g3S1VOZUlSWmozYS9hRGowei9TYmdxVy9VU3JmVE1hMTJaSnZIbFhIekR2RnZtMEFzUm9rR00vRFdoTFZFK0tYbkRBPT0K",
+      "url": "https://github.com/duongMyColor/app-ATP-Releases/archive/refs/tags/APT-0.1.0.zip"
     },
     "darwin-aarch64": {
-      "signature": "MÃ_CỦA_MAC_M1_M2_SẼ_CẬP_NHẬT_SAU",
-      "url": "LINK_TẢI_MAC_M1_SẼ_CẬP_NHẬT_SAU"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS09ZTnlrNXdhb2NFVGhDTjhQT0M1RlFOWkRSQjdhaEQ5eXdSQm9DQUFxZXJoUzNIVzFwS3RueVFHRVIvSTdkR3JYTmdWV0xEZkV0ZGdzUkNlUzU5azNuSTZFbmpsTVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxNDM5MTc3CWZpbGU6QXB0aXMgRW5nbGlzaCBMZWFybmluZ18wLjEuMF94NjQtc2V0dXAuZXhlCmtBUW1nRnpyd3l6dDR4ZUJuZ3g3S1VOZUlSWmozYS9hRGowei9TYmdxVy9VU3JmVE1hMTJaSnZIbFhIekR2RnZtMEFzUm9rR00vRFdoTFZFK0tYbkRBPT0K",
+      "url": "https://github.com/duongMyColor/app-ATP-Releases/archive/refs/tags/APT-0.1.0.zip"
     },
     "darwin-x86_64": {
-      "signature": "MÃ_CỦA_MAC_INTEL_SẼ_CẬP_NHẬT_SAU",
-      "url": "LINK_TẢI_MAC_INTEL_SẼ_CẬP_NHẬT_SAU"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS09ZTnlrNXdhb2NFVGhDTjhQT0M1RlFOWkRSQjdhaEQ5eXdSQm9DQUFxZXJoUzNIVzFwS3RueVFHRVIvSTdkR3JYTmdWV0xEZkV0ZGdzUkNlUzU5azNuSTZFbmpsTVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxNDM5MTc3CWZpbGU6QXB0aXMgRW5nbGlzaCBMZWFybmluZ18wLjEuMF94NjQtc2V0dXAuZXhlCmtBUW1nRnpyd3l6dDR4ZUJuZ3g3S1VOZUlSWmozYS9hRGowei9TYmdxVy9VU3JmVE1hMTJaSnZIbFhIekR2RnZtMEFzUm9rR00vRFdoTFZFK0tYbkRBPT0K",
+      "url": "https://github.com/duongMyColor/app-ATP-Releases/archive/refs/tags/APT-0.1.0.zip"
     },
     "linux-x86_64": {
-      "signature": "MÃ_CỦA_LINUX_SẼ_CẬP_NHẬT_SAU",
-      "url": "LINK_TẢI_LINUX_SẼ_CẬP_NHẬT_SAU"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUS09ZTnlrNXdhb2NFVGhDTjhQT0M1RlFOWkRSQjdhaEQ5eXdSQm9DQUFxZXJoUzNIVzFwS3RueVFHRVIvSTdkR3JYTmdWV0xEZkV0ZGdzUkNlUzU5azNuSTZFbmpsTVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgxNDM5MTc3CWZpbGU6QXB0aXMgRW5nbGlzaCBMZWFybmluZ18wLjEuMF94NjQtc2V0dXAuZXhlCmtBUW1nRnpyd3l6dDR4ZUJuZ3g3S1VOZUlSWmozYS9hRGowei9TYmdxVy9VU3JmVE1hMTJaSnZIbFhIekR2RnZtMEFzUm9rR00vRFdoTFZFK0tYbkRBPT0K",
+      "url": "https://github.com/duongMyColor/app-ATP-Releases/archive/refs/tags/APT-0.1.0.zip"
     }
   }
 }
